@@ -1,6 +1,4 @@
-<<<<<<< HEAD
 
-=======
 # AI-Assisted Cryptanalysis of Classical Ciphers
 
 An interactive cybersecurity and cryptography project that combines **statistical analysis, language scoring, machine learning, and cryptanalysis techniques** to analyze and recover plaintext from classical ciphers.
@@ -375,4 +373,4 @@ Possible future work includes:
 **GitHub:** https://github.com/kunalparihar-01/AI-Assisted-Cryptanalysis
 
 **Live Demo:** https://ai-cryptanalysis.streamlit.app/
->>>>>>> account_a/main
+
