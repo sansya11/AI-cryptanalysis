@@ -370,7 +370,7 @@ Possible future work includes:
 
 **AI-Assisted Cryptanalysis of Classical Ciphers Using Machine Learning and Statistical Analysis**
 
-**GitHub:** https://github.com/kunalparihar-01/AI-Assisted-Cryptanalysis
+**GitHub:** https://github.com/sansya11/AI-cryptanalysis
 
 **Live Demo:** https://ai-cryptanalysis.streamlit.app/
 
