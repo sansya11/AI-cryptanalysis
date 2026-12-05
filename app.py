@@ -7,7 +7,6 @@ Launch with:
 Navigation structure:
     Sidebar → Home | Encrypt | Decrypt | Cryptanalysis | Frequency Analysis | ML Model | About
 """
-
 import sys
 import os
 
